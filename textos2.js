@@ -1,0 +1,77 @@
+/* textos novos do site v2 */
+(function(){
+const N = {
+pt:{m_text:"Tem uma Ibiza que não aparece no folheto. Calas de água parada, pinheiros até a beira do penhasco, torres que vigiavam piratas. Jarles mora na ilha há dez anos e foi atrás dela a pé.",
+k1t:"O guia de quem atravessou Ibiza a pé",k1p:"Cala por cala, pela beira dos penhascos, saindo às cinco e meia da manhã.",
+k2t:"Praia por praia",k2p:"A história de cada lugar, dos fenícios até hoje, com o que mudou dos anos 60 pra cá.",
+k3t:"O que fica fora do roteiro",k3p:"Faróis, torres de defesa, mercadinhos hippies e necrópoles.",
+k4t:"Vai no seu bolso",k4p:"E-book em PDF, por enquanto em português. Baixou, abre sem sinal.",
+bump:"Levar junto o boné da lagartixa",kit:"Complete o kit",put:"Adicionar",guia:"E-book Ibiza Secreta",
+j_title:"Quem é o Jarles",j_p:"Brasileiro, mora em Ibiza há dez anos. Botou a mochila nas costas e começou a contornar a ilha a pé. O que ele viu no caminho é o que está no guia.",
+cap_title:"O boné",cap1t:"Lagartixa bordada",cap1p:"Mosaico em relevo na frente.",cap2t:"Sarja lavada",cap2p:"Toque macio, cor de quem já pegou sol.",cap3t:"Nome atrás",cap3p:"Ibiza Secreta em uma linha, sobre o ajuste.",cap_btn:"Escolher a minha cor",
+ig_title:"A ilha continua no Instagram",ig_p:"Praias, caminhos e histórias de Ibiza, toda semana.",ig_btn:"Seguir @ibizasecreta",
+soon:"As vendas ainda não abriram. Acompanhe no Instagram @ibizasecreta.",scroll:"Role"},
+es:{m_text:"Hay una Ibiza que no sale en el folleto. Calas de agua quieta, pinos hasta el borde del acantilado, torres que vigilaban a los piratas. Jarles vive en la isla desde hace diez años y fue a buscarla a pie.",
+k1t:"La guía de quien rodeó Ibiza a pie",k1p:"Cala por cala, por el borde de los acantilados, saliendo a las cinco y media.",
+k2t:"Playa por playa",k2p:"La historia de cada lugar, de los fenicios hasta hoy.",
+k3t:"Lo que queda fuera de la ruta",k3p:"Faros, torres de defensa, mercadillos hippies y necrópolis.",
+k4t:"Va en tu bolsillo",k4p:"E-book en PDF, por ahora en portugués. Una vez descargado, se abre sin cobertura.",
+bump:"Llevar también la gorra con la sargantana",kit:"Completa el kit",put:"Añadir",guia:"E-book Ibiza Secreta",
+j_title:"Quién es Jarles",j_p:"Brasileño, vive en Ibiza desde hace diez años. Se echó la mochila al hombro y empezó a rodear la isla a pie. Lo que vio por el camino está en la guía.",
+cap_title:"La gorra",cap1t:"Sargantana bordada",cap1p:"Mosaico en relieve delante.",cap2t:"Sarga lavada",cap2p:"Tacto suave, color de quien ya tomó el sol.",cap3t:"Nombre detrás",cap3p:"Ibiza Secreta en una línea, sobre el ajuste.",cap_btn:"Elegir mi color",
+ig_title:"La isla sigue en Instagram",ig_p:"Playas, caminos e historias de Ibiza, cada semana.",ig_btn:"Seguir @ibizasecreta",
+soon:"Las ventas aún no están abiertas. Síguenos en Instagram: @ibizasecreta.",scroll:"Baja"},
+en:{m_text:"There is an Ibiza that never makes the brochure. Still-water coves, pines right to the cliff edge, towers that once watched for pirates. Jarles has lived here for ten years and went looking for it on foot.",
+k1t:"A guide by someone who walked around Ibiza",k1p:"Cove by cove, along the cliff edges, setting off at half past five.",
+k2t:"Beach by beach",k2p:"The story of each place, from the Phoenicians to today.",
+k3t:"Off the usual route",k3p:"Lighthouses, watchtowers, hippy markets and ancient burial grounds.",
+k4t:"Fits in your pocket",k4p:"PDF e-book, currently in Portuguese. Once downloaded it opens with no signal.",
+bump:"Add the lizard cap too",kit:"Complete the kit",put:"Add",guia:"Ibiza Secreta e-book",
+j_title:"Who is Jarles",j_p:"A Brazilian who has lived in Ibiza for ten years. He put on a backpack and started walking around the island. What he saw along the way is in the guide.",
+cap_title:"The cap",cap1t:"Stitched lizard",cap1p:"Raised mosaic on the front.",cap2t:"Washed twill",cap2p:"Soft hand, a sun-faded colour.",cap3t:"Name at the back",cap3p:"Ibiza Secreta in one line, above the strap.",cap_btn:"Pick my colour",
+ig_title:"The island goes on over on Instagram",ig_p:"Beaches, paths and stories from Ibiza, every week.",ig_btn:"Follow @ibizasecreta",
+soon:"Sales are not open yet. Follow @ibizasecreta on Instagram.",scroll:"Scroll"},
+de:{m_text:"Es gibt ein Ibiza, das in keinem Prospekt steht. Stille Buchten, Pinien bis an die Klippe, Türme, die einst nach Piraten Ausschau hielten. Jarles lebt seit zehn Jahren hier und hat es zu Fuß gesucht.",
+k1t:"Der Guide von einem, der Ibiza umwandert hat",k1p:"Bucht für Bucht, an den Klippen entlang, Start um halb sechs.",
+k2t:"Strand für Strand",k2p:"Die Geschichte jedes Ortes, von den Phöniziern bis heute.",
+k3t:"Abseits der üblichen Route",k3p:"Leuchttürme, Wachtürme, Hippiemärkte und antike Nekropolen.",
+k4t:"Passt in die Tasche",k4p:"E-Book als PDF, vorerst auf Portugiesisch. Einmal geladen, auch ohne Netz lesbar.",
+bump:"Die Eidechsen-Cap dazunehmen",kit:"Das Set ergänzen",put:"Dazu",guia:"E-Book Ibiza Secreta",
+j_title:"Wer ist Jarles",j_p:"Ein Brasilianer, seit zehn Jahren auf Ibiza. Er hat den Rucksack geschultert und angefangen, die Insel zu umwandern. Was er unterwegs gesehen hat, steht im Guide.",
+cap_title:"Die Cap",cap1t:"Gestickte Eidechse",cap1p:"Erhabenes Mosaik vorne.",cap2t:"Gewaschener Twill",cap2p:"Weicher Griff, sonnengebleichte Farbe.",cap3t:"Name hinten",cap3p:"Ibiza Secreta in einer Zeile, über dem Verschluss.",cap_btn:"Meine Farbe wählen",
+ig_title:"Die Insel geht auf Instagram weiter",ig_p:"Strände, Wege und Geschichten aus Ibiza, jede Woche.",ig_btn:"@ibizasecreta folgen",
+soon:"Der Verkauf ist noch nicht gestartet. Folge @ibizasecreta auf Instagram.",scroll:"Scrollen"},
+zh:{m_text:"有一个伊比萨，从不出现在旅游手册里。静水小海湾，直到崖边的松林，曾经瞭望海盗的石塔。Jarles 在岛上住了十年，徒步去寻找它。",
+k1t:"一位徒步环岛者写的指南",k1p:"沿着悬崖，一个海湾接一个海湾，清晨五点半出发。",
+k2t:"逐个海滩",k2p:"每个地方的故事，从腓尼基人到今天。",
+k3t:"常规路线之外",k3p:"灯塔、瞭望塔、嬉皮市集和古墓群。",
+k4t:"装进口袋",k4p:"PDF 电子书，目前为葡萄牙语。下载后无需网络即可阅读。",
+bump:"同时带上蜥蜴棒球帽",kit:"凑齐一套",put:"添加",guia:"Ibiza Secreta 电子书",
+j_title:"Jarles 是谁",j_p:"一位在伊比萨生活了十年的巴西人。他背起背包，开始徒步环岛。一路所见都写在指南里。",
+cap_title:"棒球帽",cap1t:"刺绣蜥蜴",cap1p:"正面立体马赛克刺绣。",cap2t:"水洗斜纹布",cap2p:"手感柔软，日晒般的颜色。",cap3t:"背面名字",cap3p:"调节带上方一行 Ibiza Secreta。",cap_btn:"挑选颜色",
+ig_title:"海岛故事在 Instagram 继续",ig_p:"每周分享伊比萨的海滩、小路和故事。",ig_btn:"关注 @ibizasecreta",
+soon:"销售尚未开始，请关注 Instagram @ibizasecreta。",scroll:"向下"}
+};
+for(const l in N) Object.assign(TEXTS[l], N[l]);
+})();
+
+;(function(){
+const N = {
+pt:{l_p3:"Ibiza não tinha nenhuma cobra nativa, e por isso a sargantana nunca precisou aprender a fugir delas. Por volta de 2003, as primeiras chegaram escondidas em oliveiras ornamentais trazidas de fora. Desde então ela sumiu de muitas áreas onde antes estava em todo muro.",
+ l_p4:"Separadas em ilhotas, as populações foram ficando diferentes: há lagartixas verdes, azuis, marrons e quase pretas. É daí que vem o mosaico da marca. Se encontrar uma, olhe, fotografe e deixe ela onde está, sem dar comida.",
+ lf1:"Só existe aqui",lf1s:"Ibiza, Formentera e ilhotas",lf2:"Em perigo",lf2s:"cuidado é parte da viagem",lf3:"Muitas cores",lf3s:"cada ilhota tem a sua",ig_follow:"Seguir",ig_msg:"Mensagem"},
+es:{l_p3:"Ibiza no tenía ninguna serpiente autóctona, así que la sargantana nunca tuvo que aprender a huir de ellas. Hacia 2003 llegaron las primeras, escondidas en olivos ornamentales traídos de fuera. Desde entonces ha desaparecido de muchas zonas donde estaba en cada muro.",
+ l_p4:"Separadas en islotes, las poblaciones se fueron diferenciando: hay lagartijas verdes, azules, marrones y casi negras. De ahí viene el mosaico de la marca. Si ves una, mírala, hazle una foto y déjala donde está, sin darle comida.",
+ lf1:"Solo vive aquí",lf1s:"Ibiza, Formentera e islotes",lf2:"En peligro",lf2s:"cuidarla es parte del viaje",lf3:"Muchos colores",lf3s:"cada islote tiene el suyo",ig_follow:"Seguir",ig_msg:"Mensaje"},
+en:{l_p3:"Ibiza had no native snakes, so the lizard never had to learn to escape them. Around 2003 the first ones arrived, hidden in ornamental olive trees shipped in from outside. Since then it has vanished from many places where it used to sit on every wall.",
+ l_p4:"Cut off on small islets, the populations grew apart: there are green, blue, brown and almost black lizards. That is where the brand's mosaic comes from. If you meet one, look, take a photo and leave it where it is, without feeding it.",
+ lf1:"Only found here",lf1s:"Ibiza, Formentera and islets",lf2:"Endangered",lf2s:"care is part of the trip",lf3:"Many colours",lf3s:"each islet has its own",ig_follow:"Follow",ig_msg:"Message"},
+de:{l_p3:"Auf Ibiza gab es keine heimischen Schlangen, deshalb musste die Eidechse nie lernen, vor ihnen zu fliehen. Um 2003 kamen die ersten, versteckt in importierten Zier-Olivenbäumen. Seitdem ist sie an vielen Orten verschwunden, wo sie früher auf jeder Mauer saß.",
+ l_p4:"Auf kleinen Inselchen isoliert, entwickelten sich die Bestände verschieden: Es gibt grüne, blaue, braune und fast schwarze Eidechsen. Daher kommt das Mosaik der Marke. Wenn du eine siehst, schau, fotografiere und lass sie, wo sie ist, ohne sie zu füttern.",
+ lf1:"Nur hier zu Hause",lf1s:"Ibiza, Formentera, Inselchen",lf2:"Gefährdet",lf2s:"Rücksicht gehört zur Reise",lf3:"Viele Farben",lf3s:"jede Insel hat ihre",ig_follow:"Folgen",ig_msg:"Nachricht"},
+zh:{l_p3:"伊比萨原本没有本土蛇类，所以壁蜥从来不需要学会躲避它们。2003 年前后，第一批蛇藏在从外地运来的观赏橄榄树里登岛。此后，在许多过去墙头随处可见的地方，它已经消失了。",
+ l_p4:"被分隔在小岛上的种群逐渐变得不同：有绿色、蓝色、棕色，还有几乎全黑的。品牌的马赛克正来自这里。如果遇见它，看一看、拍张照，让它留在原地，不要喂食。",
+ lf1:"只在这里",lf1s:"伊比萨、福门特拉和小岛",lf2:"濒危物种",lf2s:"爱护是旅行的一部分",lf3:"多种颜色",lf3s:"每座小岛各不相同",ig_follow:"关注",ig_msg:"发消息"}
+};
+for(const l in N) Object.assign(TEXTS[l], N[l]);
+})();
